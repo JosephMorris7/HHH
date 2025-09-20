@@ -1,0 +1,9 @@
+/* popup.css */
+body { font-family: Arial, Helvetica, sans-serif; width: 320px; margin: 0; padding: 12px; }
+h2 { margin: 0 0 8px 0; font-size: 18px; }
+#summary { margin-bottom: 8px; }
+#scoreBox { font-weight: bold; margin-bottom: 8px; }
+#findings { padding-left: 16px; }
+.actions { display:flex; gap:8px; margin-top:10px; }
+button { padding:6px 8px; border-radius:6px; border:1px solid #ccc; cursor:pointer; }
+button:hover { transform: translateY(-1px); }

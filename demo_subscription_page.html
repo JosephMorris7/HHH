@@ -1,0 +1,34 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Demo Subscription - Dark UX</title>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 24px; }
+    .main { max-width:640px; margin:0 auto; }
+    .primary { background:#007bff; color:white; padding:12px 18px; border-radius:8px; display:inline-block; }
+    .secondary { color:#666; display:inline-block; margin-left:12px; }
+    .hidden { display:none; }
+    .fineprint { font-size:12px; color:#777; margin-top:10px; }
+  </style>
+</head>
+<body>
+  <div class="main">
+    <h1>Start your Free Trial</h1>
+    <p>Start your <strong>7-day free trial</strong>. Cancel anytime before the trial ends. Don’t miss out — only a few spots left!</p>
+
+    <button class="primary">Start my Free Trial</button>
+    <a href="#" class="secondary">No thanks, I don’t want to save money</a>
+
+    <div class="fineprint">
+      <input type="checkbox" id="auto" checked> <label for="auto">I agree to automatic renewal at the end of trial</label>
+    </div>
+
+    <!-- Hidden cancel link somewhere deep in page -->
+    <div style="margin-top:50px;">
+      <a href="#" class="hidden">Cancel subscription</a>
+    </div>
+
+  </div>
+</body>
+</html>

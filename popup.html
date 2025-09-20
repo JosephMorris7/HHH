@@ -1,0 +1,32 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Dark UX Detector</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <div id="app">
+      <h2>Dark UX Detector</h2>
+      <div id="summary">Analyzing current page...</div>
+      <div id="scoreBox"></div>
+      <ul id="findings"></ul>
+      <div class="actions">
+        <button id="highlightBtn">Highlight on Page</button>
+        <button id="reportBtn">Report Pattern</button>
+      </div>
+      <hr />
+      <div id="suggestions">
+        <strong>Quick tips:</strong>
+        <ol>
+          <li>Look for explicit "Cancel" or "Unsubscribe" links.</li>
+          <li>Uncheck any preselected boxes for auto-renew.</li>
+          <li>Report misleading language to app store / support.</li>
+        </ol>
+      </div>
+    </div>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
